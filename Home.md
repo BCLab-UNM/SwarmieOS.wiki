@@ -10,10 +10,11 @@ sudo apt update
 sudo apt upgrade 
 sudo apt install openssh-server 
 ssh-keygen 
-sudo apt install python-rosinstall python-catkin-tools ros-kinetic-robot-localization ros-kinetic-hector-gazebo-plugins ros-kinetic-joystick-drivers ros-kinetic-grid-map ros-kinetic-rosserial-python ros-kinetic-rosserial-arduino ros-kinetic-usb-cam ros-kinetic-multimaster-fkie libusb-dev ipython curl
+sudo apt install curl
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
 sudo apt-get update
+sudo apt install python-rosinstall python-catkin-tools ros-kinetic-robot-localization ros-kinetic-hector-gazebo-plugins ros-kinetic-joystick-drivers ros-kinetic-grid-map ros-kinetic-rosserial-python ros-kinetic-rosserial-arduino ros-kinetic-usb-cam ros-kinetic-multimaster-fkie libusb-dev ipython
 sudo apt-get install ros-kinetic-desktop-full
 sudo rosdep init
 rosdep update
@@ -22,6 +23,7 @@ sudo apt install python-rosdep python-rosinstall python-rosinstall-generator pyt
 wget https://downloads.arduino.cc/arduino-1.8.19-linux64.tar.xz
 tar -xf arduino-1.8.19-linux64.tar.xz
 sudo adduser swarmie dialout
+sudo adduser swarmie video
 cat .ssh/id_rsa.pub 
 echo "Please go to https://github.com/BCLab-UNM/SwarmieOS/settings/keys and add this key then press Enter to continue"
 read 
