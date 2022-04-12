@@ -26,6 +26,7 @@ sudo adduser swarmie dialout
 sudo adduser swarmie video
 cat .ssh/id_rsa.pub 
 echo "Please go to https://github.com/BCLab-UNM/SwarmieOS/settings/keys and add this key then press Enter to continue"
+echo "Please reboot the system to use the updated SHA hash"
 read 
 git clone git@github.com:BCLab-UNM/SwarmieOS.git
 cd SwarmieOS/
