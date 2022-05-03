@@ -10,11 +10,21 @@ source ~/.bashrc
 sudo apt install python3-rosdep python3-rosinstall python3-rosinstall-generator python3-wstool build-essential
 sudo rosdep init
 rosdep update
-sudo apt install python-catkin-tools ros-noetic-robot-localization ros-noetic-hector-gazebo-plugins git qtcreator libcap2-bin ros-noetic-grid-map ros-noetic-rosserial-python ros-noetic-rosserial-arduino ros-noetic-usb-cam ros-noetic-fkie-master-sync ros-noetic-fkie-master-discovery ros-noetic-joy ros-noetic-grid-map
+sudo apt install python-catkin-tools ros-noetic-robot-localization ros-noetic-hector-gazebo-plugins git qtcreator libcap2-bin ros-noetic-grid-map ros-noetic-rosserial-python ros-noetic-rosserial-arduino ros-noetic-usb-cam ros-noetic-fkie-master-sync ros-noetic-fkie-master-discovery ros-noetic-joy ros-noetic-grid-map  ros-noetic-random-numbers ros-noetic-robot-localization
+
+sudo systemctl set-default multi-user # disable starting the x server
+sudo apt install python-is-python3
+
+wget https://downloads.arduino.cc/arduino-1.8.19-linux64.tar.xz
+tar -xf arduino-1.8.19-linux64.tar.xz
+sudo adduser swarmie dialout
+sudo adduser swarmie video
 
 ssh-keygen 
 cat .ssh/id_rsa.pub
 
 git clone --recursive git@github.com:BCLab-UNM/SwarmieOS.git
+
+
 
 ```
