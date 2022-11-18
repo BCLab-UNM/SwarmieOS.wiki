@@ -10,7 +10,7 @@ source ~/.bashrc
 sudo apt install python3-rosdep python3-rosinstall python3-rosinstall-generator python3-wstool build-essential
 sudo rosdep init
 rosdep update
-sudo apt install ros-noetic-robot-localization ros-noetic-hector-gazebo-plugins git qtcreator libcap2-bin ros-noetic-grid-map ros-noetic-rosserial-python ros-noetic-rosserial-arduino ros-noetic-usb-cam ros-noetic-fkie-master-sync ros-noetic-fkie-master-discovery ros-noetic-joy ros-noetic-grid-map  ros-noetic-random-numbers ros-noetic-ublox ros-noetic-apriltag ros-noetic-apriltag-ros ros-noetic-ublox
+sudo apt install ros-noetic-robot-localization ros-noetic-hector-gazebo-plugins git qtcreator libcap2-bin ros-noetic-grid-map ros-noetic-rosserial-python ros-noetic-rosserial-arduino ros-noetic-usb-cam ros-noetic-fkie-master-sync ros-noetic-fkie-master-discovery ros-noetic-joy ros-noetic-grid-map  ros-noetic-random-numbers ros-noetic-ublox ros-noetic-apriltag ros-noetic-apriltag-ros ros-noetic-ublox python3-colcon-common-extensions
 
 sudo systemctl set-default multi-user # disable starting the x server
 sudo apt install python-is-python3
