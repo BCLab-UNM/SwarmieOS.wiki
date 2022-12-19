@@ -28,6 +28,7 @@ ssh-keygen
 cat .ssh/id_rsa.pub #Add the output of this to https://github.com/settings/ssh/new and create the new key
 
 git clone --recursive git@github.com:BCLab-UNM/SwarmieOS.git
-
+cd SwarmieOS
+colcon build --continue-on-error --symlink-install
 
 ```
