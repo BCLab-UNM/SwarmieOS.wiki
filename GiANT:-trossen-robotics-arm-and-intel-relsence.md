@@ -1,0 +1,31 @@
+# Camera
+## install
+## run the camera
+`ros2 launch realsense2_camera rs_launch.py depth_module.profile:=640x480x30`
+
+# Arm
+https://www.trossenrobotics.com/pincherx-100-robot-arm.aspx
+### @TODO Carter need to clean this up, just wanted to put all the basic components here  
+
+`sudo apt install python3-serial ros-humble-realsense2-camera ros-humble-dynamixel-sdk ros-humble-ros2-control ros-humble-ros2-control-test-assets ros-humble-graph-msgs ros-humble-rviz-visual-tools ros-humble-hardware-interface ros-humble-moveit ros-humble-tf-transformations`
+
+```bash
+git clone git@github.com:Interbotix/interbotix_ros_manipulators.git
+cd interbotix_ros_manipulators/
+chmod +x interbotix_ros_xsarms/install/amd64/xsarm_amd64_install.sh
+## @NOTE they have an autoremove call this can break your system if some package has been marked for removal that something might still need to use but is not properly listed as a dependency so if you are worried about that remove that line
+./interbotix_ros_xsarms/install/amd64/xsarm_amd64_install.sh -d humble
+```
+
+```bash
+cd /home/$USER/interbotix_ws/
+colcon build 
+source ~/interbotix_ws/install/setup.bash
+```
+
+```bash
+source /opt/ros/humble/setup.bash
+source ~/interbotix_ws/install/local_setup.bash
+cd /home/$USER/SwarmieOS/src/interbotix_ros_manipulators/interbotix_ros_xsarms/examples/interbotix_xsarm_joy/
+ros2 launch ./launch/xsarm_joy.launch.py robot_model:=px100 controller:=xbox360
+```
