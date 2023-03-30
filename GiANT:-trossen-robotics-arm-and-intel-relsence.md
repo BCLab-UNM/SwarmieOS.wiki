@@ -11,6 +11,9 @@ https://www.trossenrobotics.com/pincherx-100-robot-arm.aspx
 
 
 `sudo pip3 install transforms3d`
+
+`sudo pip3 install modern_robotics`
+
 ```bash
 git clone git@github.com:Interbotix/interbotix_ros_manipulators.git
 cd interbotix_ros_manipulators/
