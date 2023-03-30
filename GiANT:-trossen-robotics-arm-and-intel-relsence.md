@@ -5,7 +5,10 @@
 
 # Arm
 https://www.trossenrobotics.com/pincherx-100-robot-arm.aspx
+
 ### @TODO Carter need to clean this up, just wanted to put all the basic components here  
+
+http://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/software_setup.html
 
 `sudo apt install python3-serial ros-humble-realsense2-camera ros-humble-dynamixel-sdk ros-humble-ros2-control ros-humble-ros2-control-test-assets ros-humble-graph-msgs ros-humble-rviz-visual-tools ros-humble-hardware-interface ros-humble-moveit ros-humble-tf-transformations`
 
