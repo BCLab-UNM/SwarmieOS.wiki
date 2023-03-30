@@ -9,6 +9,8 @@ https://www.trossenrobotics.com/pincherx-100-robot-arm.aspx
 
 `sudo apt install python3-serial ros-humble-realsense2-camera ros-humble-dynamixel-sdk ros-humble-ros2-control ros-humble-ros2-control-test-assets ros-humble-graph-msgs ros-humble-rviz-visual-tools ros-humble-hardware-interface ros-humble-moveit ros-humble-tf-transformations`
 
+
+`sudo pip3 install transforms3d`
 ```bash
 git clone git@github.com:Interbotix/interbotix_ros_manipulators.git
 cd interbotix_ros_manipulators/
