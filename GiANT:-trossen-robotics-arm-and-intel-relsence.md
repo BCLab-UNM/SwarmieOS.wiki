@@ -1,3 +1,5 @@
+See https://github.com/BCLab-UNM/SwarmieOS/blob/humble/misc/playbook_humble.yaml
+
 # Camera
 ## install
 ## run the camera
