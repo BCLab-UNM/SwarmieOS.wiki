@@ -15,6 +15,9 @@ http://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/softwa
 `sudo apt install python3-serial ros-humble-realsense2-camera ros-humble-dynamixel-sdk ros-humble-ros2-control ros-humble-ros2-control-test-assets ros-humble-graph-msgs ros-humble-rviz-visual-tools ros-humble-hardware-interface ros-humble-moveit ros-humble-tf-transformations ros-humble-joint-trajectory-controller`
 
 
+monica_arm
+
+
 `sudo pip3 install transforms3d`
 
 `sudo pip3 install modern_robotics`
@@ -38,4 +41,33 @@ source /opt/ros/humble/setup.bash
 source ~/interbotix_ws/install/local_setup.bash
 cd /home/$USER/SwarmieOS/src/interbotix_ros_manipulators/interbotix_ros_xsarms/examples/interbotix_xsarm_joy/
 ros2 launch ./launch/xsarm_joy.launch.py robot_model:=px100 controller:=xbox360
+```
+
+### newer instructions
+
+### Start the arm
+```
+cd interbotix_ws/
+source ./install/setup.bash
+ros2 launch interbotix_xsarm_ros_control xsarm_ros_control.launch.py robot_model:=px100 robot_name:=monica_arm
+```
+
+### Unlock the arm
+`ros2 service call /monica_arm/torque_enable interbotix_xs_msgs/srv/TorqueEnable "{cmd_type: 'group', name: 'all', enable: false}"`
+
+### Lock the arm
+`ros2 service call /monica_arm/torque_enable interbotix_xs_msgs/srv/TorqueEnable "{cmd_type: 'group', name: 'all', enable: true}"`
+
+in the case of the other robot monica_arm -> ross_arm
+
+## On the leader robot
+```
+cd MARIAM/src/demos
+python3 SineMoveBase.py
+```
+
+## On the follower robot
+```
+cd MARIAM/src/demos
+python3 offsetMoveBase.py
 ```
