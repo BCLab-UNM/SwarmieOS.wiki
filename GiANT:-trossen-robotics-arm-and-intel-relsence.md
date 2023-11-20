@@ -1,5 +1,11 @@
 See https://github.com/BCLab-UNM/SwarmieOS/blob/humble/misc/playbook_humble.yaml
 
+Assume a full Humble Desktop install: 
+i.e.
+```bash
+sudo apt install ros-humble-desktop-full
+```
+
 # Camera
 ## install
 ## run the camera
